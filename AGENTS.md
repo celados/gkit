@@ -70,7 +70,7 @@ Use [CONTEXT.md](./CONTEXT.md) for current canonical language and
 ## Local install after every change
 
 On the user's machines `gkit` is the release bundle in `~/.local/bin`,
-installed by `hq tool.update`. A change is not done when
+installed by `hq tool.update` (or the repo-root `install.sh`, which verifies `SHA256SUMS`). A change is not done when
 it merges or releases. It is done when the user's local `gkit` runs it. The
 user does not watch for this, so do it without being asked:
 
