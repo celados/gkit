@@ -1,0 +1,11 @@
+{
+	"tools": [
+		{
+			"name": "gkit",
+			"method": "gh-release",
+			"repo": "celados/gkit",
+			"verify": "gkit --version",
+			"note": "Google/marketing data kit CLI. Standalone bundle unpacks its docs/manifests to ~/.cache/gkit/assets/<hash>/ on first run."
+		}
+	]
+}
